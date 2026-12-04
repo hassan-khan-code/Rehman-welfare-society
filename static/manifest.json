@@ -1,0 +1,58 @@
+{
+  "name": "Rah-e-Aman Welfare Society",
+  "short_name": "RWS",
+  "description": "Hospital Management CRM System for Rah-e-Aman Welfare Society",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6F2",
+  "theme_color": "#5C3A21",
+  "lang": "en",
+  "categories": ["medical", "health", "business"],
+  "icons": [
+    {
+      "src": "/static/rehman-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/rehman-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/rehman-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/static/rehman-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Rah-e-Aman Welfare Society HMS Dashboard"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Go to Dashboard",
+      "url": "/?view=dashboard",
+      "icons": [{ "src": "/static/rehman-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Patients",
+      "short_name": "Patients",
+      "description": "View Patients",
+      "url": "/?view=patients",
+      "icons": [{ "src": "/static/rehman-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
